@@ -34,3 +34,7 @@ python3 main.py
 ```
 
 Requiere Python 3 con Tkinter.
+
+## Derechos de autor
+
+© 2026 Itzel Ortiz. Todos los derechos reservados. El código está publicado para que puedas revisarlo como parte de mi portafolio. No está permitido copiarlo, redistribuirlo ni usarlo, total o parcialmente, sin mi autorización por escrito.
